@@ -106,13 +106,13 @@
 
 </div>
 
-## 📈 Contribution Activity
 
-<div align="center">
+## 🌊 3D Contribution Graph
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=srihita466&bg_color=05080D&color=55DFFF&line=168BFF&point=8BEAFF&area=true&hide_border=true" width="100%" />
+<p align="center">
+  <img src="https://raw.githubusercontent.com/srihita466/srihita466/main/profile-3d-contrib/profile-night-view.svg" width="100%" />
+</p>
 
-</div>
 
 
 ## ✨ Digital Particle Wave
