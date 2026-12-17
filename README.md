@@ -1,11 +1,13 @@
 
 <!-- HEADER -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/srihita466/srihits466/main/bubbles.svg" width="100%" />
-
-<p align="center">
   <img src="https://raw.githubusercontent.com/srihita466/srihita466/main/bubbles.svg" width="100%" />
 </p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:05080D,100:087EA4&height=200&section=header&text=Hey%20there,%20I'm%20Srihita!&fontSize=38&fontColor=ffffff&animation=fadeIn" width="100%" />
+</p>
+
+
 
 <div align="center">
 
