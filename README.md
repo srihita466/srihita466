@@ -98,6 +98,8 @@
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=srihita466&layout=compact&theme=tokyonight&hide_border=true" height="165" />
 
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=srihita466&bg_color=05080d&color=8beaff&line=087eff&point=35cfff&area=true&hide_border=true" width="100%" />
+
 <br/>
 
 <img src="https://streak-stats.demolab.com?user=srihita466&theme=tokyonight&hide_border=true" width="70%" />
