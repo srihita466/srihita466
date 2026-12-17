@@ -112,12 +112,11 @@
 
 </div>
 
-## 🐍 Contribution Snake
+
+## ✨ Digital Particle Wave
 
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/srihita466/srihita466/output/github-contribution-grid-snake.svg" width="100%" />
-
+  <img src="https://raw.githubusercontent.com/srihita466/srihita466/main/particle-wave.svg" width="100%" />
 </div>
 
 
