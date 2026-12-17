@@ -107,10 +107,10 @@
 </div>
 
 
-## 🌊 3D Contribution Graph
+## 🌊 Ocean Ripple Activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/srihita466/srihita466/main/profile-3d-contrib/profile-night-view.svg" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=srihita466&bg_color=05080d&color=8beaff&line=00cfff&point=ffffff&area=true&area_color=087eff&hide_border=true&custom_title=My%20Coding%20Waves" width="100%" />
 </p>
 
 
