@@ -52,7 +52,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,cpp,html,css,js,react,git,github,vscode,streamlit&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,cpp,vscode,streamlit&theme=dark" />
 
 </div>
 
